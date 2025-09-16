@@ -1,0 +1,28 @@
+# Ignore environment variable files
+.env
+
+# Ignore node_modules and build artifacts
+node_modules/
+dist/
+build/
+coverage/
+uploads/
+logs/
+*.log
+
+# Ignore OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ignore all files and folders except source code
+# (Uncomment the next line to ignore everything by default)
+# *
+
+# Do not ignore source files (adjust as needed)
+!src/
+!app.js
+!package.json
+!package-lock.json
+
