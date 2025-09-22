@@ -122,6 +122,15 @@ const swaggerUi = require('swagger-ui-express');
 const swaggerSpec = require('./swagger');
 app.use('/api/docs', swaggerUi.serve, swaggerUi.setup(swaggerSpec));
 
+/**
+ * Serves the raw OpenAPI JSON at /api/swagger.json for Postman import.
+ * You can import this URL directly in Postman ("Import" > "Link").
+ */
+app.get('/api/swagger.json', (req, res) => {
+    res.setHeader('Content-Type', 'application/json');
+    res.send(swaggerSpec);
+});
+
 // -------------------- 404 Not Found Handler --------------
 
 /**
