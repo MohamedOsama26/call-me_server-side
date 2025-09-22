@@ -1,3 +1,6 @@
+// This file generates the OpenAPI (Swagger) specification for the API.
+// The resulting JSON can be served as an endpoint for import into Postman or other tools.
+
 const swaggerJSDoc = require('swagger-jsdoc');
 
 const options = {
@@ -20,4 +23,3 @@ const options = {
 const swaggerSpec = swaggerJSDoc(options);
 
 module.exports = swaggerSpec;
-
